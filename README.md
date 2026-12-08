@@ -82,13 +82,17 @@ Facility A runs out of Medicine X in ~4 days; Facility B holds surplus Medicine 
 
 ## Screenshots
 
-- **Landing & Animated Supply Mesh**: `/`
-- **Command Center (Stockout Clocks + Live Map)**: `/dashboard`
-- **Inventory & Holt-Winters Forecast**: `/inventory`
-- **Expiry Radar (FEFO Timeline)**: `/expiry`
-- **Redistribution Hub & Approvals**: `/redistribution`
-- **Procurement Planner**: `/procurement`
-- **What-If Lab & Time Machine**: `/simulator`
+### Command Center — Patna District Supply Mesh & KPIs (`/dashboard`)
+![MediMesh Command Center](./screenshots/command-center.jpg)
+
+### Smart Resource Redistribution Hub (`/redistribution`)
+![Smart Resource Redistribution Hub](./screenshots/redistribution-hub.jpg)
+
+### Transfer Proposal Card with Live Constraint Checks
+![Transfer Proposal Approval Card](./screenshots/transfer-proposal-card.png)
+
+### What-If Stress Lab & Time Machine (`/simulator`)
+![What-If Stress Lab & Time Machine](./screenshots/what-if-simulator.jpg)
 
 ---
 
