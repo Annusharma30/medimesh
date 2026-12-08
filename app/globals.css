@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 204 38% 97%;
+    --foreground: 215 42% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 42% 11%;
+    --primary: 174 82% 29%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 199 30% 93%;
+    --secondary-foreground: 215 35% 18%;
+    --muted: 204 26% 92%;
+    --muted-foreground: 215 18% 42%;
+    --accent: 171 65% 91%;
+    --accent-foreground: 174 84% 22%;
+    --border: 210 24% 86%;
+    --input: 210 24% 86%;
+    --ring: 174 82% 29%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 218 48% 6%;
+    --foreground: 210 30% 94%;
+    --card: 217 44% 10%;
+    --card-foreground: 210 30% 94%;
+    --primary: 172 72% 44%;
+    --primary-foreground: 218 48% 6%;
+    --secondary: 217 34% 16%;
+    --secondary-foreground: 210 30% 92%;
+    --muted: 217 32% 15%;
+    --muted-foreground: 215 18% 64%;
+    --accent: 174 48% 16%;
+    --accent-foreground: 168 78% 72%;
+    --border: 217 30% 19%;
+    --input: 217 30% 19%;
+    --ring: 172 72% 44%;
+  }
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Subtle glass card styling */
+.glass-card {
+  background: hsla(var(--card) / 0.86);
+  backdrop-filter: blur(12px);
+  border: 1px solid hsla(var(--border) / 0.9);
+}
+
+/* Animated dashed SVG/Leaflet route flow */
+@keyframes meshDashFlow {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+.mesh-flow-line {
+  animation: meshDashFlow 1.6s linear infinite;
+}
+
+/* Leaflet overrides for dark & light harmony */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
